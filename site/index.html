@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b121a">
+  <meta name="description" content="宏观指标、热点观察与政策日历">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>投资情报中心</title>
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./"><span aria-hidden="true"></span> 投资情报中心</a>
+    <nav aria-label="导航"><a href="#trend">走势</a><a href="#calendar">日历</a><a href="#archive">归档</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p id="stamp" class="eyebrow" role="status">正在读取报告</p>
+      <h1 id="title">市场观察</h1>
+      <p id="summary" class="summary"></p>
+      <div id="metrics" class="metrics"></div>
+    </section>
+    <div class="layout">
+      <section class="panel" id="trend">
+        <div class="heading"><h2>数据走势</h2><select id="series" aria-label="选择数据序列"></select></div>
+        <p id="chart-meta" class="muted"></p>
+        <div id="chart"></div>
+      </section>
+      <section class="panel" id="calendar"><h2>政策与数据日历</h2><div id="calendar-items"></div></section>
+    </div>
+    <div class="layout">
+      <section class="panel"><h2>热点推荐</h2><div id="hotspots"></div></section>
+      <section class="panel"><h2>事件时间轴</h2><div id="events" class="timeline"></div></section>
+    </div>
+    <section class="panel archive" id="archive">
+      <div class="heading"><h2>历史报告</h2><input id="search" type="search" placeholder="搜索标题、摘要、日期" aria-label="搜索历史报告"></div>
+      <div id="reports"></div><button id="more" hidden>加载更多</button>
+    </section>
+  </main>
+  <footer>北京时间 · 数据口径和来源见各报告</footer>
+</body>
+</html>
